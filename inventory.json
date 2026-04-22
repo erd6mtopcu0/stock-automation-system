@@ -1,0 +1,161 @@
+[ {
+  "name" : "Fiat Doblo",
+  "category" : "Automotive",
+  "price" : 850000.0,
+  "stockQuantity" : 117
+}, {
+  "name" : "iPhone 15",
+  "category" : "Electronics",
+  "price" : 55000.0,
+  "stockQuantity" : 10
+}, {
+  "name" : "Gaming Mouse",
+  "category" : "Electronics",
+  "price" : 450.0,
+  "stockQuantity" : 9
+}, {
+  "name" : "iPhone 16 Pro",
+  "category" : "Electronics",
+  "price" : 75000.0,
+  "stockQuantity" : 5
+}, {
+  "name" : "Dining Table",
+  "category" : "Furniture",
+  "price" : 4500.0,
+  "stockQuantity" : 1
+}, {
+  "name" : "MacBook Pro M3",
+  "category" : "Electronics",
+  "price" : 95000.0,
+  "stockQuantity" : 6
+}, {
+  "name" : "Samsung S24 Ultra",
+  "category" : "Electronics",
+  "price" : 68000.0,
+  "stockQuantity" : 16
+}, {
+  "name" : "AirPods Pro 2",
+  "category" : "Electronics",
+  "price" : 8500.0,
+  "stockQuantity" : 39
+}, {
+  "name" : "Winter Tire Set",
+  "category" : "Automotive",
+  "price" : 14000.0,
+  "stockQuantity" : 23
+}, {
+  "name" : "Engine Oil 5W-30",
+  "category" : "Automotive",
+  "price" : 1200.0,
+  "stockQuantity" : 50
+}, {
+  "name" : "Brake Pad",
+  "category" : "Automotive",
+  "price" : 850.0,
+  "stockQuantity" : 4
+}, {
+  "name" : "Tesla Wall Connector",
+  "category" : "Automotive",
+  "price" : 18000.0,
+  "stockQuantity" : 6
+}, {
+  "name" : "Office Chair Ergonomic",
+  "category" : "Furniture",
+  "price" : 3200.0,
+  "stockQuantity" : 12
+}, {
+  "name" : "Bookshelf Walnut",
+  "category" : "Furniture",
+  "price" : 1800.0,
+  "stockQuantity" : 8
+}, {
+  "name" : "Queen Size Bed",
+  "category" : "Furniture",
+  "price" : 15000.0,
+  "stockQuantity" : 5
+}, {
+  "name" : "Olive Oil 5L",
+  "category" : "Grocery",
+  "price" : 1800.0,
+  "stockQuantity" : 25
+}, {
+  "name" : "Basmati Rice 5kg",
+  "category" : "Grocery",
+  "price" : 450.0,
+  "stockQuantity" : 100
+}, {
+  "name" : "Black Tea 1kg",
+  "category" : "Grocery",
+  "price" : 280.0,
+  "stockQuantity" : 150
+}, {
+  "name" : "Honey Organic",
+  "category" : "Grocery",
+  "price" : 350.0,
+  "stockQuantity" : 4
+}, {
+  "name" : "Orange Juice 1L",
+  "category" : "Drink",
+  "price" : 45.0,
+  "stockQuantity" : 80
+}, {
+  "name" : "Mineral Water 6-Pack",
+  "category" : "Drink",
+  "price" : 60.0,
+  "stockQuantity" : 200
+}, {
+  "name" : "Energy Drink",
+  "category" : "Drink",
+  "price" : 55.0,
+  "stockQuantity" : 120
+}, {
+  "name" : "Red Wine Cabernet",
+  "category" : "Drink",
+  "price" : 750.0,
+  "stockQuantity" : 24
+}, {
+  "name" : "Mechanical Keyboard",
+  "category" : "Electronics",
+  "price" : 2400.0,
+  "stockQuantity" : 18
+}, {
+  "name" : "Ultrawide Monitor 34\"",
+  "category" : "Electronics",
+  "price" : 14500.0,
+  "stockQuantity" : 9
+}, {
+  "name" : "Bose QuietComfort",
+  "category" : "Electronics",
+  "price" : 12000.0,
+  "stockQuantity" : 22
+}, {
+  "name" : "Electric Drill",
+  "category" : "Tools",
+  "price" : 2800.0,
+  "stockQuantity" : 14
+}, {
+  "name" : "Screwdriver Set",
+  "category" : "Tools",
+  "price" : 650.0,
+  "stockQuantity" : 45
+}, {
+  "name" : "Hammer Steel",
+  "category" : "Tools",
+  "price" : 350.0,
+  "stockQuantity" : 30
+}, {
+  "name" : "Yoga Mat",
+  "category" : "Sports",
+  "price" : 850.0,
+  "stockQuantity" : 60
+}, {
+  "name" : "Dumbbell Set 20kg",
+  "category" : "Sports",
+  "price" : 1600.0,
+  "stockQuantity" : 10
+}, {
+  "name" : "Tennis Racket",
+  "category" : "Sports",
+  "price" : 3500.0,
+  "stockQuantity" : 5
+} ]
